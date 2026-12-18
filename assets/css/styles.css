@@ -718,10 +718,9 @@ body:has(dialog[open]) {overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){#gallery button:hover .photo>span{scale:1}}
 
-/* Frame the supplied JN mark inside its transparent margins. */
-.nav__logo {width:58px;height:44px;overflow:hidden;flex-shrink:0}
-.nav__logo img {width:159%;max-width:none;height:auto;transform:translate(-18.5%,-26.9%)}
-@media(max-width:767px){.nav__logo {width:42px;height:32px}}
+.nav__logo {width:90px;flex-shrink:0}
+.nav__logo img {width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:8px}
+@media(max-width:767px){.nav__logo {width:60px}}
 .platforms {color:#91BED4;text-wrap:balance}
 .platforms span {color:#F26101}
 .home__data .button {background:#D9E8F5;color:#304269;transition:background-color .18s ease}
