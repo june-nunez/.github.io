@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="projects/photos.css">
 
-    <!-- =====BOX ICONS===== -->
-    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
     <!-- Font Awesome CDN (Free Version) -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
-    <title>Portfolio website complete</title>
+    <title>June Nuñez | Web &amp; Mobile Developer</title>
+    <meta name="description" content="June Nuñez provides iOS development, WordPress customization, frontend implementation and UI/UX support for VA agencies, freelancers and business owners.">
 </head>
 <body>
     <!--===== HEADER =====-->
@@ -27,13 +27,13 @@
                     <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
                     <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
                     <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
-                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
                 </ul>
             </div>
 
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-menu'></i>
-            </div>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
+                ☰</button>
         </nav>
     </header>
 
@@ -41,25 +41,29 @@
         <!--===== HOME =====-->
         <section class="home bd-grid" id="home">
             <div class="home__data">
-                <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">June</span><br> Mobile Developer</h1>
+                <h1 class="home__title">Hi,<br>I’m <span class="home__title-color">June</span><br> Web &amp; Mobile Developer</h1>
+                <p class="platforms">WordPress · UI/UX Design · Technical Support</p>
 
-                <a href="#contact" class="button">Contact</a>
+                <a href="#services" class="button">View Services</a>
             </div>
 
             <div class="home__social">
-                <a href="https://www.linkedin.com/in/june-nu%C3%B1ez-66304a224/" target="_blank" rel="noopener noreferrer" class="home__social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://github.com/june-nunez" target="_blank" rel="noopener noreferrer" class="home__social-icon"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.facebook.com/hyperion081" target="_blank" rel="noopener noreferrer" class="home__social-icon"><i class="fa-brands fa-facebook"></i></a>
-            </div>
+        <a class="home__social-icon link-icon" href="https://github.com/june-nunez" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i aria-hidden="true" class="fa-brands fa-github"></i><span>GitHub</span></a>
+        <a class="home__social-icon link-icon" href="https://www.linkedin.com/in/june-nunez-632602437/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span></a>
+        <a class="home__social-icon link-icon" href="https://www.facebook.com/Dawn.June.23" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i aria-hidden="true" class="fa-brands fa-facebook"></i><span>Facebook</span></a>
+        <a class="home__social-icon link-icon" href="https://www.tiktok.com/@codex_081" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><i aria-hidden="true" class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+        <a class="home__social-icon link-icon" href="mailto:nunezjune70@gmail.com" aria-label="Email" title="Email"><i aria-hidden="true" class="fa-solid fa-envelope"></i><span>Email</span></a>
+        <a class="home__social-icon link-icon" href="https://wa.me/639274952242" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+    </div>
 
             <div class="home__img">
-                <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <svg class="home__blob" role="img" aria-label="June Nuñez in a navy suit" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
                     <mask id="mask0" mask-type="alpha">
                         <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
                     </mask>
                     <g mask="url(#mask0)">
                         <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                        <image class="home__blob-img" href="assets/img/perfil.png"/>
+                        <image x="55" y="32" width="369" height="498" href="assets/img/june-suit.png"/>
                     </g>
                 </svg>
             </div>
@@ -71,18 +75,14 @@
 
             <div class="about__container bd-grid">
                 <div class="about__img">
-                    <img src="assets/img/about.jpg" alt="">
+                    <img src="assets/img/june-coding.png" alt="June Nuñez coding at his desk">
                 </div>
 
                 <div>
-                    <h2 class="about__subtitle">I'am June</h2>
-                    <p class="about__text">I am an <strong>iOS Developer with 2.5 years of professional experience</strong>, specializing in building clean, scalable, and user-focused mobile applications using <strong>Swift</strong> and <strong>UIKit</strong>.
-
-                        Before working professionally as an iOS Developer, I self-studied Swift programming, which helped me build a strong foundation in problem-solving, code structure, and understanding Apple’s development ecosystem. This self-driven learning shaped my discipline, adaptability, and passion for continuous improvement.
-
-                        I have experience developing e-commerce and service-based applications, working with features such as UI layout, reusable components, API integration, and maintaining readable, maintainable code. I value clean architecture, performance, and creating smooth user experiences.
-
-                    I’m always eager to learn new technologies, improve my craft, and take on challenges that push my skills further as a mobile developer.</p>          
+                    <h2 class="about__subtitle">I’m June</h2>
+                    <p class="about__text">I help VA agencies, freelancers and business owners build and maintain websites and mobile apps.</p>
+                    <p class="about__text">My background is in iOS development. Over 2½ years, I’ve built shopping and delivery features with Swift and UIKit. I also have hands-on experience with WordPress, website layouts and UI/UX design.</p>
+                    <p class="about__text">I’m happy to start with a small task, like fixing a mobile layout or updating a WordPress page, and work with your team over time.</p>          
                 </div>                                   
             </div>
         </section>
@@ -93,9 +93,8 @@
 
             <div class="skills__container bd-grid">          
                 <div>
-                    <h2 class="skills__subtitle">Profesional Skills</h2>
-                    <p class="skills__text">I have hands-on experience in iOS development, building apps using Swift, UIKit, and modern mobile design principles.
-                    I also have experience integrating APIs, managing state, and following clean architecture.</p>
+                    <h2 class="skills__subtitle">Mobile Development</h2>
+                    <p class="skills__text">I build reusable app screens, connect them to APIs and handle loading states.</p>
                     <div class="skills__data">
                         <div class="skills__names">
                             <i class="fa-brands fa-swift skills__icon"></i>
@@ -147,7 +146,7 @@
                     <div class="skills__data">
                         <div class="skills__names">
                             <i class="fa-brands fa-uikit skills__icon"></i>
-                            <span class="skills__name">UIKIT</span>
+                            <span class="skills__name">UIKit</span>
                         </div>
                         <div class="skills__bar skills__UIkit">
 
@@ -170,8 +169,47 @@
                     </div>
                 </div>
                 <div>              
-                    <img src="assets/img/skills.jpg" alt="" class="skills__img">
+                    <h2 class="skills__subtitle">Web Development</h2>
+                    <p class="skills__text">I customize WordPress sites, build responsive pages and help maintain existing websites.</p>
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="fa-brands fa-wordpress skills__icon" aria-hidden="true"></i>
+                            <span class="skills__name">WordPress Setup &amp; Customization</span>
+                        </div>
+                        <div class="skills__bar" style="width:60%" aria-hidden="true"></div>
+                        <span class="skills__percentage">60%</span>
+                    </div>
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="fa-solid fa-code skills__icon" aria-hidden="true"></i>
+                            <span class="skills__name">Frontend Development</span>
+                        </div>
+                        <div class="skills__bar" style="width:60%" aria-hidden="true"></div>
+                        <span class="skills__percentage">60%</span>
+                    </div>
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <svg class="skills__icon" aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 22H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v3M2 17h14m-4 5v5m-5 0h9"/>
+                                <rect x="20" y="12" width="10" height="17" rx="2"/>
+                                <path d="M24 26h2"/>
+                            </svg>
+                            <span class="skills__name">Responsive Web Layouts</span>
+                        </div>
+                        <div class="skills__bar" style="width:70%" aria-hidden="true"></div>
+                        <span class="skills__percentage">70%</span>
+                    </div>
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="fa-solid fa-screwdriver-wrench skills__icon" aria-hidden="true"></i>
+                            <span class="skills__name">Website Maintenance</span>
+                        </div>
+                        <div class="skills__bar" style="width:65%" aria-hidden="true"></div>
+                        <span class="skills__percentage">65%</span>
+                    </div>
+                    <div class="web-images"><img src="assets/img/skills.jpg" alt="" class="skills__img">
                     <img src="assets/img/work.jpg" alt="" class="skills__img">
+                </div>
                 </div>
             </div>
         </section>
@@ -179,9 +217,10 @@
         <!--===== WORK =====-->
         <section class="work section" id="work">
             <h2 class="section-title">Work</h2>
+            <p class="hint">Select a project to see my iOS work and explore Android and web design concepts.</p>
 
             <div class="work__container bd-grid">
-                <div class="work__img" 
+                <button type="button" class="work__img" aria-haspopup="dialog" 
                 data-logo="assets/img/work1.jpg"
                 data-company="BeautyMNL APP"
                 data-screenshot="assets/img/beautymnl-full.png"
@@ -191,8 +230,8 @@
                 Followed MVVM architecture
                 Built reusable UIKit components">
                 <img src="assets/img/work1.jpg" alt="BeautyMNL APP">
-            </div>
-            <div class="work__img" 
+            </button>
+            <button type="button" class="work__img" aria-haspopup="dialog" 
             data-logo="assets/img/work2.jpg"
             data-company="MetroMart APP"
             data-screenshot="assets/img/metromart.png"
@@ -201,69 +240,90 @@
             API integration and data handling
             Debugging and performance fixes">
             <img src="assets/img/work2.jpg" alt="MetroMart APP">
-        </div>
-        <div class="work__img" 
+            </button>
+        <button type="button" class="work__img" aria-haspopup="dialog" 
         data-logo="assets/img/work3.jpg"
         data-company="Appetiser APP"
         data-screenshot="assets/img/appitiser.png"
-        data-desc="Developed features for e-commerce and on-demand delivery applications.Implemented product listing, cart, and checkout flows
+        data-desc="Developed features for e-commerce and on-demand delivery applications.
+        Implemented product listing, cart, and checkout flows
         Integrated REST APIs for real-time data handling
         Applied MVVM architecture for better code separation
         Built reusable UIKit components
         Fixed UI bugs and improved app performance
         Collaborated with designers and backend developers">
         <img src="assets/img/work3.jpg" alt="Appetiser APP">
-    </div>
+            </button>
 </div>
 </section>
 
 
-<!--===== CONTACT =====-->
-<section class="contact section" id="contact">
-    <h2 class="section-title">Contact</h2>
-
-    <div class="contact__container bd-grid">
-        <form action="" class="contact__form">
-            <input type="text" placeholder="Name" class="contact__input">
-            <input type="mail" placeholder="Email" class="contact__input">
-            <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
-            <input type="button" value="Send" class="contact__button button">
-        </form>
+<section class="section" id="projects">
+    <h2 class="section-title">Personal Projects</h2>
+    <p class="hint">Select a project to explore its iOS, Android and Web layouts.</p>
+    <div class="bd-grid" id="gallery"></div>
+</section>
+<script src="projects/samples.js"></script>
+<script src="projects/catalog.js"></script>
+<section class="section" id="services">
+    <h2 class="section-title">Services</h2>
+    <div class="bd-grid offerings">
+        <div>
+            <h3>Web development</h3>
+            <p>Set up and customize WordPress sites, turn designs into responsive pages and fix frontend layout issues.</p>
+        </div>
+        <div>
+            <h3>Mobile UI &amp; UX</h3>
+            <p>Build iOS screens and reusable components, review user flows and refine spacing, navigation and interaction states.</p>
+        </div>
+        <div>
+            <h3>Technical support</h3>
+            <p>Update website content, troubleshoot display issues and handle routine maintenance for your team or clients.</p>
+        </div>
+    </div>
+    <div class="availability">
+        <p>I’m available for project-based and part-time work, including subcontracting and white-label support under your agency’s brand.</p>
+        <a class="button" href="https://wa.me/639274952242" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
     </div>
 </section>
 </main>
 
 <!--===== FOOTER =====-->
 <footer class="footer">
-    <p class="footer__title">June</p>
+    <p class="footer__title">June Nuñez</p>
     <div class="footer__social">
-        <a href="https://www.facebook.com/hyperion081" target="_blank" rel="noopener noreferrer" class="footer__icon"><i class="fa-brands fa-facebook"></i></a>
-        <a href="https://www.instagram.com/codex.vierusha/" target="_blank" rel="noopener noreferrer" class="footer__icon"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@codex_081" target="_blank" rel="noopener noreferrer" class="footer__icon"><i class="fa-brands fa-tiktok"></i></i></a>
+        <a class="footer__icon link-icon" href="https://github.com/june-nunez" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i aria-hidden="true" class="fa-brands fa-github"></i><span>GitHub</span></a>
+        <a class="footer__icon link-icon" href="https://www.linkedin.com/in/june-nunez-632602437/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span></a>
+        <a class="footer__icon link-icon" href="https://www.facebook.com/Dawn.June.23" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i aria-hidden="true" class="fa-brands fa-facebook"></i><span>Facebook</span></a>
+        <a class="footer__icon link-icon" href="https://www.tiktok.com/@codex_081" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><i aria-hidden="true" class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+        <a class="footer__icon link-icon" href="mailto:nunezjune70@gmail.com" aria-label="Email" title="Email"><i aria-hidden="true" class="fa-solid fa-envelope"></i><span>Email</span></a>
+        <a class="footer__icon link-icon" href="https://wa.me/639274952242" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
     </div>
-    <p class="footer__copy">&#169; Codex. All rigths reserved</p>
+    <p class="footer__copy">&#169; June Nuñez. All rights reserved</p>
 </footer>
 
 <!--===== WORK MODAL =====-->
-<div id="workModal" class="modal">
+<dialog aria-labelledby="modalCompany" id="workModal" class="modal">
     <div class="modal__content">
-        <span id="closeModal" class="modal__close">&times;</span>
+        <button id="closeModal" aria-label="Close" class="modal__close" autofocus>&times;</button>
         <div class="modal__header">
-            <img id="modalLogo" src="" alt="Company Logo" class="modal__logo">
+            <img id="modalLogo" alt="" class="modal__logo">
             <h3 id="modalCompany" class="modal__company"></h3>
         </div>
-        <div class="modal__body">
-            <img id="modalScreenshot" src="" alt="Screenshot" class="modal__screenshot">
-            <p id="modalDesc" class="modal__desc"></p>
+        <div class="views" role="group" aria-label="Platform">
+            <button aria-pressed="true">iOS</button>
+            <button aria-pressed="false">Android</button>
+            <button aria-pressed="false">Web</button>
         </div>
+        <div class="modal__body">
+            <img id="modalScreenshot" alt="iOS app screens" class="modal__screenshot">
+            <div id="modalDesc" class="modal__desc"></div>
+        </div>
+        <div id="concept" hidden></div>
+        <iframe hidden id="preview" title="Interactive project preview"></iframe>
+        <a hidden id="expand" target="_blank" rel="noopener">Open full demo ↗</a>
     </div>
-</div>
-
-
-<!--===== SCROLL REVEAL =====-->
-<script src="https://unpkg.com/scrollreveal"></script>
-
-<!--===== MAIN JS =====-->
+</dialog>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

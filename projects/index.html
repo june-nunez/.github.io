@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal Projects · June Nuñez</title><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="photos.css"></head>
+<body>
+<nav><a href="../index.html#projects">← Portfolio</a><select id="choose" aria-label="Personal project"></select></nav>
+<main>
+<div class="modes" aria-label="Layout" role="group"><button>iOS</button><button>Android</button><button>Web</button></div>
+<section id="shell">
+<header><div class="brand"></div><h1></h1><p id="intro"></p></header>
+<div class="content">
+<form><input type="search" aria-label="Search"><button>Search</button></form>
+<div class="tools"><button id="all" aria-pressed="true">Explore</button><button id="saved" aria-pressed="false"></button><select aria-label="Sort results" id="sort"><option>Default order</option><option></option><option>Name A–Z</option></select></div>
+<div class="info"><strong id="group"></strong><button id="refresh">↻ Get live data</button></div>
+<p role="status" id="status"></p><p id="note"></p>
+<div id="results"></div>
+<footer></footer>
+</div></section></main>
+<script src="catalog.js"></script><script src="samples.js"></script><script src="app.js"></script>
+</body></html>
