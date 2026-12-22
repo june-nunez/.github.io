@@ -770,3 +770,49 @@ body:has(dialog[open]) {overflow:hidden}
 }
 .project-actions button::after {content: ""; position: absolute; inset: 0}
 .project-actions a {position: relative}
+
+/* Collaboration */
+.collaboration__intro {
+  max-width: 72ch;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+.collaboration h3 {margin: 0 0 .5rem; line-height: 1.35}
+.collaboration p {line-height: 1.65}
+.collaboration__options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2rem;
+}
+.collaboration__options li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid #91BED4;
+}
+.collaboration__options svg {
+  background: #D9E8F5;
+  border-radius: 50%;
+  padding: .65rem;
+  width: 2.8rem;
+  height: 2.8rem;
+}
+.collaboration__closing {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 1rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: #D9E8F5;
+  border-radius: 1rem;
+}
+.collaboration__cta {text-align: center}
+.collaboration__cta .button {margin-top: 1rem; padding-inline: 1.25rem}
+@media (max-width: 767px) {
+  .collaboration__options, .collaboration__closing {grid-template-columns: 1fr}
+  .collaboration__options li {gap: .75rem; padding: 1.1rem 0}
+  .collaboration__closing {gap: 1.25rem}
+  .collaboration__cta {border-top: 1px solid #91BED4; padding-top: 1.25rem}
+}
