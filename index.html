@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="assets/css/styles.css?v=0523bd05">
+    <link rel="stylesheet" href="assets/css/styles.css?v=ca1d81c5">
     <link rel="stylesheet" href="projects/photos.css">
 
     <!-- Font Awesome CDN (Free Version) -->
@@ -140,45 +140,65 @@
         <!--===== WORK =====-->
         <section class="work section" id="work">
             <h2 class="section-title">Work</h2>
-            <p class="hint">Select a project to see my iOS work and explore Android and web design concepts.</p>
-
+            <p class="hint">My contributions to iOS apps. The Android and Web previews are design concepts.</p>
             <div class="work__container bd-grid">
-                <button type="button" class="work__img" aria-haspopup="dialog" 
-                data-logo="assets/img/work1.jpg"
-                data-company="BeautyMNL APP"
-                data-screenshot="assets/img/beautymnl-full.png"
-                data-desc="Developed product listing screens
-                Implemented cart and checkout UI
-                Integrated REST APIs
-                Followed MVVM architecture
-                Built reusable UIKit components">
-                <img src="assets/img/work1.jpg" alt="BeautyMNL APP">
-            </button>
-            <button type="button" class="work__img" aria-haspopup="dialog" 
-            data-logo="assets/img/work2.jpg"
-            data-company="MetroMart APP"
-            data-screenshot="assets/img/metromart.png"
-            data-desc="Worked on grocery delivery features
-            Improved loading states and UX
-            API integration and data handling
-            Debugging and performance fixes">
-            <img src="assets/img/work2.jpg" alt="MetroMart APP">
-            </button>
-        <button type="button" class="work__img" aria-haspopup="dialog" 
-        data-logo="assets/img/work3.jpg"
-        data-company="Appetiser APP"
-        data-screenshot="assets/img/appitiser.png"
-        data-desc="Developed features for e-commerce and on-demand delivery applications.
-        Implemented product listing, cart, and checkout flows
-        Integrated REST APIs for real-time data handling
-        Applied MVVM architecture for better code separation
-        Built reusable UIKit components
-        Fixed UI bugs and improved app performance
-        Collaborated with designers and backend developers">
-        <img src="assets/img/work3.jpg" alt="Appetiser APP">
-            </button>
-</div>
-</section>
+                <article class="work__card">
+                    <div class="work__identity">
+                        <img src="assets/img/work1.jpg" alt="" width="54" height="54">
+                        <div>
+                            <h3>BeautyMNL</h3>
+                            <span>iOS development</span>
+                        </div>
+                    </div>
+                    <img class="work__preview" src="assets/img/beautymnl-full.png" alt="BeautyMNL shopping screens" loading="lazy">
+                    <p>I built product listings and the cart and checkout interfaces for the iOS app.</p>
+                    <p class="work__tools">UIKit · MVVM · REST APIs</p>
+                    <button class="work__open" type="button" aria-haspopup="dialog" aria-label="View BeautyMNL contributions and previews">View contributions <span aria-hidden="true">↗</span></button>
+                    <ul hidden>
+                        <li>Implemented product listing screens and the cart and checkout UI.</li>
+                        <li>Built reusable UIKit components and followed the MVVM architecture.</li>
+                        <li>Integrated REST APIs for the shopping experience.</li>
+                    </ul>
+                </article>
+                <article class="work__card">
+                    <div class="work__identity">
+                        <img src="assets/img/work2.jpg" alt="" width="54" height="54">
+                        <div>
+                            <h3>MetroMart</h3>
+                            <span>iOS development</span>
+                        </div>
+                    </div>
+                    <img class="work__preview" src="assets/img/metromart.png" alt="MetroMart grocery storefronts" loading="lazy">
+                    <p>I worked on grocery delivery features and improved what shoppers see while data loads.</p>
+                    <p class="work__tools">API integration · Data handling</p>
+                    <button class="work__open" type="button" aria-haspopup="dialog" aria-label="View MetroMart contributions and previews">View contributions <span aria-hidden="true">↗</span></button>
+                    <ul hidden>
+                        <li>Contributed to grocery delivery features in the iOS app.</li>
+                        <li>Integrated APIs and handled response data.</li>
+                        <li>Improved loading states, debugged issues, and fixed performance problems.</li>
+                    </ul>
+                </article>
+                <article class="work__card">
+                    <div class="work__identity">
+                        <img src="assets/img/work3.jpg" alt="" width="54" height="54">
+                        <div>
+                            <h3>Appetiser</h3>
+                            <span>iOS development</span>
+                        </div>
+                    </div>
+                    <img class="work__preview" src="assets/img/appitiser.png" alt="Mobile app screens from an Appetiser project" loading="lazy">
+                    <p>I worked with designers and backend developers on shopping and on-demand delivery apps.</p>
+                    <p class="work__tools">UIKit · MVVM · REST APIs</p>
+                    <button class="work__open" type="button" aria-haspopup="dialog" aria-label="View Appetiser contributions and previews">View contributions <span aria-hidden="true">↗</span></button>
+                    <ul hidden>
+                        <li>Implemented product listing, cart, and checkout flows with the team.</li>
+                        <li>Built reusable UIKit components and used MVVM to separate UI and application logic.</li>
+                        <li>Integrated REST APIs for real-time data handling.</li>
+                        <li>Fixed interface bugs and improved app performance.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
 
 
 <section class="section" id="projects">
@@ -247,6 +267,6 @@
         <a hidden id="expand" target="_blank" rel="noopener">Open full demo ↗</a>
     </div>
 </dialog>
-<script src="assets/js/main.js?v=e47f7df7"></script>
+<script src="assets/js/main.js?v=418b64f0"></script>
 </body>
 </html>

@@ -33,7 +33,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       observer.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('.home__data,.home__img,.about__container,.skills__group,.work__img,.offerings > div').forEach(el => observer.observe(el));
+  document.querySelectorAll('.home__data,.home__img,.about__container,.skills__group,.work__card,.offerings > div').forEach(el => observer.observe(el));
 }
 
 const dialog = $('#workModal');
@@ -117,20 +117,19 @@ function selectView(index) {
   };
 }
 views.forEach((button,i) => button.onclick = () => selectView(i));
-document.querySelectorAll('.work__img').forEach((button,i) => {
-  button.onclick = () => {
+document.querySelectorAll('.work__card').forEach((card,i) => {
+  card.querySelector('.work__open').onclick = () => {
     project = i;
-    const data = button.dataset;
-    $('#modalLogo').src = data.logo;
-    $('#modalCompany').textContent = data.company;
-    $('#modalScreenshot').src = data.screenshot;
-    const list = document.createElement('ul');
-    data.desc.split('\n').forEach(line => {
-      const li = document.createElement('li');
-      li.textContent = line.trim();
-      list.append(li);
-    });
-    $('#modalDesc').replaceChildren(list);
+    const screenshot = card.querySelector('.work__preview');
+    $('#modalLogo').src = card.querySelector('.work__identity img').src;
+    $('#modalCompany').textContent = card.querySelector('h3').textContent;
+    $('#modalScreenshot').src = screenshot.src;
+    $('#modalScreenshot').alt = screenshot.alt;
+    const list = card.querySelector('ul').cloneNode(true);
+    list.hidden = false;
+    const heading = document.createElement('h4');
+    heading.textContent = 'My iOS contributions';
+    $('#modalDesc').replaceChildren(heading, list);
     selectView(0);
     dialog.showModal();
     dialog.scrollTop = 0;
