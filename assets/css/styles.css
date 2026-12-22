@@ -826,3 +826,39 @@ body:has(dialog[open]) {overflow:hidden}
   .collaboration__closing {gap: 1.25rem}
   .collaboration__cta {border-top: 1px solid #91BED4; padding-top: 1.25rem}
 }
+
+/* Testimonials */
+.testimonials__intro {
+  width: min(90%, 64ch);
+  margin: 0 auto 2rem;
+  text-align: center;
+  line-height: 1.65;
+}
+.testimonials__intro h3 {margin: 0 0 .5rem}
+.testimonials__list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1.25rem;
+}
+.testimonials__list figure {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  background: #fff;
+  border: 1px solid #D9E8F5;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+.testimonials__list figure:only-child {width: min(100%, 68ch); justify-self: center}
+.testimonials__list blockquote {margin: 0; line-height: 1.7; white-space: pre-line}
+.testimonials__list figcaption {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #D9E8F5;
+}
+.testimonials__list img {flex: none; height: 48px; object-fit: cover; border-radius: 50%}
+.testimonials__list small {display: block; font-size: .875rem; margin-top: .2rem}
