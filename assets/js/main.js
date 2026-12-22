@@ -33,7 +33,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       observer.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('.home__data,.home__img,.about__container,.skills__data,.skills__img,.work__img,.offerings > div').forEach(el => observer.observe(el));
+  document.querySelectorAll('.home__data,.home__img,.about__container,.skills__group,.work__img,.offerings > div').forEach(el => observer.observe(el));
 }
 
 const dialog = $('#workModal');
