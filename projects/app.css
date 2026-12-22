@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-body{margin:0;background:#f4f4f2;color:#212328;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 nav,main{width:min(1060px,94%);margin:auto}
 nav,.info,.tools,form,.brand,.modes,article>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 nav,.info,article>div{justify-content:space-between}
@@ -7,13 +7,13 @@ nav{padding:20px 0}
 a{color:var(--ink);font-weight:650}
 button,select,input{font:inherit;font-size:14px;background:white;color:inherit;border:1px solid #ddd;border-radius:12px;padding:10px 14px;min-height:42px;max-width:100%}
 button,select{cursor:pointer;font-weight:600}
-button:hover,a:hover{filter:brightness(.92);text-decoration:underline}
+@media(hover:hover){button:hover,a:hover{filter:brightness(.92);text-decoration:underline}}
 button[aria-pressed=true],form button{background:var(--ink);color:white;border-color:transparent}
 .modes{justify-content:center;margin:8px 0 22px}
 .modes button{min-width:78px;border-radius:30px}
 #shell{margin:0 auto 60px;background:white;overflow:hidden;border-radius:24px;box-shadow:0 14px 50px #19253212}
 header{background:var(--ink);color:white;padding:clamp(22px,4vw,48px);position:relative;isolation:isolate;overflow:hidden}
-header:after{content:"";position:absolute;width:320px;height:320px;border:42px solid #ffffff12;box-shadow:0 0 0 38px #ffffff09;border-radius:50%;right:-100px;top:-95px;z-index:-1}
+
 .brand{font-size:13px;letter-spacing:1px;text-transform:uppercase}
 h1{font-size:clamp(32px,5vw,56px);line-height:1.1;letter-spacing:-.05em;margin:18px 0 8px}
 p{margin:6px 0}
@@ -50,15 +50,13 @@ article a{display:inline-block;margin-top:10px;font-size:14px}
 @media(max-width:480px){.tools select{width:100%}nav select{max-width:58%}form button{padding:8px}}
 
 :root {--ink:#304269;--paper:#D9E8F5;--sky:#91BED4;--orange:#F26101}
-body {background:var(--paper);color:var(--ink)}
 .embedded nav,.embedded .modes {display:none}
 .embedded main {width:100%}
 .embedded #shell {margin:0 auto;border:0;border-radius:0}
 .embedded .web {max-width:1100px}
 header {padding:28px 5%;background:#304269}
-header:after {display:none}
 header .photo {position:absolute;inset:0 0 0 45%;z-index:-1}
-header .photo:after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#304269,transparent 92%)}
+header .photo:after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#304269,#304269cc 30%,transparent 92%)}
 header .photo>span {width:max(104%,300px)}
 header #intro {width:60%;font-size:15px}
 h1 {font-size:44px}
@@ -89,7 +87,7 @@ article p {font-size:14px}
 :is(.ios,.android) header {padding:22px 18px}
 :is(.ios,.android) header .photo,.web header .photo {display:block}
 :is(.ios,.android) header .photo {left:0}
-:is(.ios,.android) header .photo:after {background:linear-gradient(90deg,#17294ce8,#17294c55),linear-gradient(transparent,#17294c99)}
+:is(.ios,.android) header .photo:after {background:linear-gradient(90deg,#17294ce8,#17294ca8),linear-gradient(transparent,#17294c99)}
 :is(.ios,.android) #intro {width:100%;font-size:14px}
 .android header {background:#304269;color:white}
 .android .tools button {border-radius:24px}
@@ -126,3 +124,13 @@ article p {font-size:14px}
 header .photo:after {inset:-1px}
 .android .tools button:not([aria-pressed=true]) {border:1px solid var(--sky)}
 .ios .tools button[aria-pressed=true] {box-shadow:0 1px 4px #30426930}
+
+:focus-visible {outline:3px solid #304269;outline-offset:2px;box-shadow:0 0 0 2px white}
+@media(pointer:coarse), (max-width:520px) {
+  button,select,input,article button,#refine button {min-height:44px}
+  article a,footer a,nav a {display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:360px) {
+  .tools {gap:5px}
+  .tools button {font-size:13px;padding:6px}
+}

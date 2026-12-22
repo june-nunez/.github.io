@@ -12,7 +12,8 @@ function read(k){try{return JSON.parse(localStorage.getItem(k))}catch{return sto
 function write(k,v){storage[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
 const chosen=new Map(idx===3?[]:read(key)||[]);
 let data=samples[idx],only=false,query='',busy=false;
-const initial=['FreeToGame snapshot · Browser games','Illustration only · Fictional scores, not current travel information','Sample products · Fictional prices in SGD','Sample menu · Fictional values. Get live data for Five Guys US.','Racion snapshot · Chicken recipes'][idx];
+const staticDemo = location.protocol === 'file:' || location.hostname.endsWith('.github.io');
+const initial=['FreeToGame snapshot · Browser games','Illustration only · Fictional scores, not current travel information','Sample products · Fictional prices in SGD','Sample menu · Fictional values.' + (staticDemo ? '' : ' Get live data for Five Guys US.'),'Racion snapshot · Chicken recipes'][idx];
 document.title=title+' · June Nuñez';
 document.body.dataset.project=id;
 function setCover(items){
@@ -104,7 +105,10 @@ function draw(){
   btn.setAttribute('aria-label',(chosen.has(k)?'Remove ':'Save ')+r.n);
   btn.onclick=()=>{
    if(chosen.has(k))chosen.delete(k);else chosen.set(k,r);
-   if(idx!==3)write(key,[...chosen]);draw();
+   if(idx!==3)write(key,[...chosen]);
+   draw();
+   const buttons=grid.querySelectorAll('button');
+   (buttons[Math.min(i,buttons.length-1)] || $('#saved')).focus({preventScroll:true});
   };
   el('h2',r.n,card);el('p',r.d,card);
   if(r.u)link(card,['Game details ↗','','View offer ↗','Menu details ↗','Open recipe ↗'][idx],r.u);
@@ -121,7 +125,7 @@ $('form').onsubmit=e=>{e.preventDefault();draw()};
 async function live(){
  if(busy)return;
  const status=$('#status');
- if(location.protocol==='file:'){status.textContent=initial+' · Live requests require the included Node server.';return}
+ if(staticDemo)return;
  busy=true;$('#refresh').disabled=true;status.textContent='Connecting to '+provider+'…';
  try{
   const q=$('input').value.trim();
@@ -135,6 +139,7 @@ async function live(){
   status.textContent=(err.message==='503'?'API key required. ':'Live data unavailable. ')+(data===samples[idx]?initial:'Showing previous results.');
  }finally{busy=false;$('#refresh').disabled=false}
 }
+$('#refresh').hidden=staticDemo;
 $('#refresh').onclick=live;
 if(idx===2||idx===4)$('#refresh').textContent='↻ Search API';
 draw();

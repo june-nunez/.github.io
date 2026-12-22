@@ -5,6 +5,11 @@ function setMenu(open) {
   menu.classList.toggle('show', open);
   toggle.setAttribute('aria-expanded', open);
 }
+const narrowNav = matchMedia('(max-width: 767px)');
+narrowNav.addEventListener('change', () => setMenu(false));
+menu.addEventListener('focusout', event => {
+  if (event.relatedTarget && !menu.contains(event.relatedTarget) && event.relatedTarget !== toggle) setMenu(false);
+});
 toggle.onclick = () => setMenu(!menu.classList.contains('show'));
 document.addEventListener('click', e => {
   if (!toggle.contains(e.target)) setMenu(false);
@@ -19,11 +24,17 @@ const sections = [...document.querySelectorAll('main section[id]')];
 function markSection() {
   const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
   const active = bottom ? sections.at(-1) : sections.filter(s => s.getBoundingClientRect().top <= 100).pop() || sections[0];
-  document.querySelectorAll('.nav__link').forEach(link =>
-    link.classList.toggle('active-link', link.hash === '#' + active.id));
+  document.querySelectorAll('.nav__link').forEach(link => {
+    const current = link.hash === '#' + active.id;
+    if (current === link.classList.contains('active-link') && current === link.hasAttribute('aria-current')) return;
+    link.classList.toggle('active-link', current);
+    if (current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
 }
 window.addEventListener('scroll', markSection, {passive:true});
 window.addEventListener('resize', markSection);
+window.addEventListener('load', markSection);
 markSection();
 
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -83,7 +94,7 @@ function selectView(index) {
   if (!index) return;
   const [heading,...items] = catalogs[project];
   const saved = project === 2;
-  demo.className = 'theme' + project + (index === 1 ? ' android' : '');
+  demo.classList.toggle('android', index === 1);
   demo.innerHTML = '<small></small><section><header><strong></strong><output></output></header><input type="search" aria-label="Search demo" placeholder="Search"><div class="catalog"></div><p hidden>No matches</p></section>';
   demo.querySelector('small').textContent = views[index].textContent + ' design concept · Sample content';
   demo.querySelector('strong').textContent = heading;

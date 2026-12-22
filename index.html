@@ -4,23 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="assets/css/styles.css?v=c44f356e">
-    <link rel="stylesheet" href="projects/photos.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=18fe35bf">
+    <link rel="stylesheet" href="projects/photos.css?v=3750d94f">
 
     <!-- Font Awesome CDN (Free Version) -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
+    <link rel="icon" href="assets/img/code-header.webp" type="image/webp">
     <title>June Nuñez | Web &amp; Mobile Developer</title>
     <meta name="description" content="June Nuñez helps agencies, freelancers, and businesses build native iOS apps, Android apps, cross-platform Flutter apps, and WordPress websites.">
 </head>
 <body>
     <!--===== HEADER =====-->
+    <a class="skip-link" href="#home">Skip to main content</a>
     <header class="l-header">
         <nav class="nav bd-grid">
             <div class="nav__logo">
-                <img src="assets/img/code-header.png" alt="June Nuñez">
+                <img src="assets/img/code-header.webp" alt="June Nuñez" width="90" height="60">
             </div>
 
+            <button class="nav__toggle" id="nav-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
+                ☰</button>
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
@@ -33,15 +37,12 @@
                     <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
                 </ul>
             </div>
-
-            <button class="nav__toggle" id="nav-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
-                ☰</button>
         </nav>
     </header>
 
     <main class="l-main">
         <!--===== HOME =====-->
-        <section class="home bd-grid" id="home">
+        <section class="home bd-grid" id="home" tabindex="-1">
             <div class="home__data">
                 <p class="home__identity"><strong>June Nuñez</strong> <span>Web &amp; Mobile Developer</span></p>
                 <h1 class="home__title">Your Reliable Development Support Partner</h1>
@@ -68,7 +69,7 @@
                     </mask>
                     <g mask="url(#mask0)">
                         <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                        <image x="55" y="32" width="369" height="498" href="assets/img/june-suit.png"/>
+                        <image x="55" y="32" width="369" height="498" href="assets/img/june-suit.webp"/>
                     </g>
                 </svg>
             </div>
@@ -80,7 +81,7 @@
 
             <div class="about__container bd-grid">
                 <div class="about__img">
-                    <img src="assets/img/june-coding.png" alt="June Nuñez coding at his desk">
+                    <img src="assets/img/june-coding.webp" alt="June Nuñez coding at his desk" loading="lazy" decoding="async">
                 </div>
 
                 <div>
@@ -150,7 +151,7 @@
                             <span>iOS development</span>
                         </div>
                     </div>
-                    <img class="work__preview" src="assets/img/beautymnl-full.png" alt="BeautyMNL shopping screens" loading="lazy">
+                    <img class="work__preview" decoding="async" src="assets/img/beautymnl-full.webp" alt="BeautyMNL shopping screens" loading="lazy">
                     <p>I built product listings and the cart and checkout interfaces for the iOS app.</p>
                     <p class="work__tools">UIKit · MVVM · REST APIs</p>
                     <button class="work__open" type="button" aria-haspopup="dialog" aria-label="View BeautyMNL contributions and previews">View contributions <span aria-hidden="true">↗</span></button>
@@ -168,7 +169,7 @@
                             <span>iOS development</span>
                         </div>
                     </div>
-                    <img class="work__preview" src="assets/img/metromart.png" alt="MetroMart grocery storefronts" loading="lazy">
+                    <img class="work__preview" decoding="async" src="assets/img/metromart.webp" alt="MetroMart grocery storefronts" loading="lazy">
                     <p>I worked on grocery delivery features and improved what shoppers see while data loads.</p>
                     <p class="work__tools">API integration · Data handling</p>
                     <button class="work__open" type="button" aria-haspopup="dialog" aria-label="View MetroMart contributions and previews">View contributions <span aria-hidden="true">↗</span></button>
@@ -186,7 +187,7 @@
                             <span>iOS development</span>
                         </div>
                     </div>
-                    <img class="work__preview" src="assets/img/appitiser.png" alt="Mobile app screens from an Appetiser project" loading="lazy">
+                    <img class="work__preview" decoding="async" src="assets/img/appitiser.webp" alt="Mobile app screens from an Appetiser project" loading="lazy">
                     <p>I worked with designers and backend developers on shopping and on-demand delivery apps.</p>
                     <p class="work__tools">UIKit · MVVM · REST APIs</p>
                     <button class="work__open" type="button" aria-haspopup="dialog" aria-label="View Appetiser contributions and previews">View contributions <span aria-hidden="true">↗</span></button>
@@ -385,7 +386,7 @@
         </figure>
     </template>
 </section>
-<script src="assets/js/testimonials.js"></script>
+<script src="assets/js/testimonials.js?v=23b2f757"></script>
 <section class="section contact" id="contact" aria-labelledby="contact-title">
     <h2 class="section-title" id="contact-title">Let's Connect</h2>
     <p class="contact__intro">Have a project in mind or need additional development support? I’m open to project-based work, part-time technical support, and long-term collaborations.</p>
@@ -450,6 +451,6 @@
         <a hidden id="expand" target="_blank" rel="noopener">Open full demo ↗</a>
     </div>
 </dialog>
-<script src="assets/js/main.js?v=418b64f0"></script>
+<script src="assets/js/main.js?v=7fc6b0b3"></script>
 </body>
 </html>

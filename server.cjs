@@ -1,6 +1,6 @@
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
 const adapters=require('./adapters.cjs');
-const types={'.css':'text/css','.html':'text/html','.js':'text/javascript','.png':'image/png','.jpg':'image/jpeg'};
+const types={'.css':'text/css','.html':'text/html','.js':'text/javascript','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
 const api={
  arcade:()=>['https://www.freetogame.com/api/games?platform=browser'],
  travel:()=>['https://api.travelriskapi.com/api/v1/countries?limit=250',{'X-API-Key':process.env.TRAVEL_RISK_API_KEY}],
