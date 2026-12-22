@@ -31,17 +31,29 @@ function usePhoto(frame,item,lazy=false){
  frame.append(img);
  img.src=item.img;
 }
-const gallery=document.querySelector('#gallery');
-if(gallery) apps.forEach((a,i)=>{
- const card=document.createElement('button');
- card.type='button';
- card.setAttribute('aria-haspopup','dialog');
- const hero=photo(covers[i]);
- hero.innerHTML+='<small>'+mark(a)+a[3]+'</small><strong>'+a[1]+'</strong>';
- usePhoto(hero,samples[i][0]);
- card.append(hero);
- const caption=document.createElement('span');
- caption.textContent=['Free game library','Travel risk explorer','Price comparison','Meal nutrition calculator','Recipe planner'][i];
- card.append(caption);
- gallery.append(card);
-});
+const gallery = document.querySelector('#gallery');
+if (gallery) {
+  const categories = ['Game discovery', 'Travel planning', 'Price comparison', 'Meal nutrition', 'Recipe planning'];
+  apps.forEach(([id, name, description, provider], i) => {
+    const card = document.createElement('article');
+    card.className = 'project-card';
+    card.innerHTML = `
+      <div class="project-shots">
+        <img loading="lazy" decoding="async" src="projects/previews/${id}-web.jpg"
+             width="990" height="710" alt="${name} desktop view showing ${categories[i].toLowerCase()} filters and results">
+        <img loading="lazy" decoding="async" src="projects/previews/${id}-ios.jpg"
+             width="390" height="810" alt="${name} mobile web layout with search and saved items controls">
+      </div>
+      <div class="project-info">
+        <p class="project-category">${categories[i]} · Web</p>
+        <h3>${name}</h3>
+        <p>${description}</p>
+        <p class="project-api">API integration · ${provider}</p>
+        <div class="project-actions">
+          <button type="button" aria-haspopup="dialog" aria-label="Preview ${name} layouts">Preview layouts</button>
+          <a href="projects/index.html?mode=web#${id}" aria-label="Open ${name} demo">Open demo <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>`;
+    gallery.append(card);
+  });
+}

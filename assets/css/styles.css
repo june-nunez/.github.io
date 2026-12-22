@@ -601,7 +601,6 @@ body:has(dialog[open]) {overflow:hidden}
 
 
 
-#gallery {grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px}
 @media(min-width:768px) and (max-width:950px){.nav__item {margin-left:1.2rem}}
 
 /* Portfolio colors and project previews */
@@ -610,16 +609,6 @@ body:has(dialog[open]) {overflow:hidden}
 .button:hover {box-shadow:0 5px 0 #F26101}
 .home__blob {fill:#91BED4}
 #about,#work,#services {background:#D9E8F5}
-#gallery button {overflow:hidden;border-radius:14px;text-align:left;background:white}
-#gallery .photo {aspect-ratio:1.55;display:flex;flex-direction:column;justify-content:space-between;padding:20px;color:white}
-#gallery .photo:after {content:'';position:absolute;inset:0;background:linear-gradient(#12244285,transparent 40%,#0c1e3ee8);z-index:-1}
-#gallery small {display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600}
-#gallery svg {width:23px;height:23px}
-#gallery strong {font-size:28px;letter-spacing:-1px}
-#gallery button>span {display:flex;justify-content:space-between;padding:16px;font-weight:600}
-#gallery button>span:after {content:'↗';color:#F26101}
-#gallery .photo>span {transition:scale .4s;transform-origin:0 0}
-#gallery button:hover .photo>span {scale:1.08}
 .modal.personal .modal__content {max-width:1080px;padding:14px 18px}
 .personal .modal__header {margin:0}
 .personal .modal__company {margin:4px 0}
@@ -638,18 +627,96 @@ body:has(dialog[open]) {overflow:hidden}
  .modal.personal {padding:4px}
  .modal.personal .modal__content {padding:10px 6px}
  .personal .modal__header {padding-left:10px}
- #gallery {margin-inline:1rem}
 }
 .modal.personal:has(.views button:not(:last-child)[aria-pressed=true]) .modal__content {max-width:452px}
-@media(min-width:960px) {
- #gallery {grid-template-columns:repeat(6,minmax(0,1fr))}
- #gallery button {grid-column:span 2}
- #gallery button:nth-child(4) {grid-column:2 / span 2}
-}
-@media(prefers-reduced-motion:reduce){#gallery button:hover .photo>span{scale:1}}
 
 .nav__logo {width:90px;flex-shrink:0}
 .nav__logo img {width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:8px}
 @media(max-width:767px){.nav__logo {width:60px}}
 .home__data .button {background:#D9E8F5;color:#304269;transition:background-color .18s ease}
 .home__data .button:is(:hover,:focus-visible) {background:#91BED4;box-shadow:none}
+
+/* Personal Projects */
+#projects .hint {
+  max-width: 66ch;
+  margin: 0 auto 2rem;
+  padding-inline: 1rem;
+  line-height: 1.65;
+}
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+.project-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: calc((100% - 2.5rem) / 3);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #D9E8F5;
+  border-radius: 1rem;
+  box-shadow: 0 5px 18px #3042691a;
+}
+.project-shots {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #D9E8F5;
+}
+.project-shots img {
+  position: absolute;
+  width: 73%;
+  height: auto;
+  left: 4%;
+  top: 8%;
+  border-radius: .45rem;
+  box-shadow: 0 4px 12px #30426926;
+}
+.project-shots img + img {
+  width: 25%;
+  left: auto;
+  right: 4%;
+  border: 2px solid #304269;
+  border-radius: .7rem;
+}
+.project-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.15rem 1.15rem .65rem;
+  line-height: 1.55;
+}
+.project-info h3 {font-size: 1.35rem; margin: .2rem 0 .45rem}
+.project-category, .project-api {font-size: .825rem; font-weight: 600}
+.project-api {margin-top: auto; padding: 1rem 0}
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: .65rem;
+  border-top: 1px solid #D9E8F5;
+}
+.project-actions :is(button,a) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--second-color);
+}
+.project-actions span {margin-left: .3rem; color: var(--first-color)}
+.project-actions :is(button,a):hover, #projects .source-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+#projects .source-link {display: block; width: fit-content; margin: 1.5rem auto 0; color: var(--second-color); font-weight: 600}
+@media(max-width: 959px) {
+  .project-card {width: calc((100% - 1.25rem) / 2)}
+}
+@media(max-width: 639px) {
+  .project-card {width: min(100%, 440px)}
+}
+.project-actions button::after {content: ""; position: absolute; inset: 0}
+.project-actions a {position: relative}
