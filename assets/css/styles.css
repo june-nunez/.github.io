@@ -5,7 +5,6 @@
   --header-height: 3rem;
   --font-semi: 600;
   /*===== Colores =====*/
-  --orange-text: #AD4100;
   --first-color: #F26101;
   --second-color: #304269;
   /*===== Fuente y tipografia =====*/
@@ -69,7 +68,7 @@ img {
 .section-title {
   position: relative;
   font-size: var(--h2-font-size);
-  color: var(--orange-text);
+  color: var(--first-color);
   margin-top: 0;
   margin-bottom: var(--mb-4);
   text-align: center;
@@ -129,7 +128,7 @@ img {
   transition: color 160ms ease, transform 160ms ease;
 }
 .nav__link:is(.active-link, :focus-visible) {
-  color: var(--orange-text);
+  color: var(--first-color);
   transform: scale(1.05);
 }
 .nav__logo {
@@ -196,7 +195,7 @@ img {
   color: var(--second-color);
 }
 .home__social-icon:hover {
-  color: var(--orange-text);
+  color: var(--first-color);
 }
 .home__blob {
   fill: #91BED4;
@@ -507,8 +506,8 @@ button {background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inh
 :focus-visible {outline:3px solid var(--second-color)!important;outline-offset:3px;box-shadow:0 0 0 3px white!important}
 .footer :focus-visible, .nav__menu.show :focus-visible {outline-color:white!important;box-shadow:none!important}
 @media (hover:hover) {
-  .nav__link:hover {color:var(--orange-text);transform:scale(1.05)}
-  .nav__menu.show .nav__link:hover {color:#FFB885}
+  .nav__link:hover {color:var(--first-color);transform:scale(1.05)}
+  .nav__menu.show .nav__link:hover {color:var(--first-color)}
 }
 .skip-link {position:fixed;left:1rem;top:-10rem;background:white;color:var(--second-color);padding:1rem;z-index:101}
 .skip-link:focus {top:.5rem}
@@ -516,7 +515,7 @@ html {scroll-padding-top:74px}
 @media(max-width:767px) {
   html {scroll-padding-top:50px}
   .nav__menu .nav__link {display:flex;width:100%;transform-origin:left}
-  .nav__menu .nav__link:is(.active-link,:focus-visible) {color:#FFB885}
+  .nav__menu .nav__link:is(.active-link,:focus-visible) {color:var(--first-color)}
 }
 .bd-grid {min-width:0}
 .hint {text-align:center;margin:0 1rem 2rem}
@@ -608,7 +607,7 @@ body:has(dialog[open]) {overflow:hidden}
 .link-icon {margin:0;display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
 .link-icon span {font-size:.9rem}
 .icons-ready .link-icon span {display:none}
-.footer__icon:hover {color:#FFB885}
+.footer__icon:hover {color:var(--first-color)}
 @media(max-width:575px){
  .link-icon span {font-size:.875rem}
 }
